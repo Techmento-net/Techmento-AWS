@@ -1,0 +1,10 @@
+# Ignora arquivos de Estado do Terraform (Eles contêm dados sensíveis)
+terraform.tfstate
+terraform.tfstate.backup
+
+# Ignora os arquivos de plugins baixados
+.terraform/
+.terraform.lock.hcl
+
+# Ignora variáveis reais (Onde está o e-mail)
+terraform.tfvars

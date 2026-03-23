@@ -1,0 +1,10 @@
+# Ignorar arquivos do Terraform para todos os projetos
+**/.terraform/
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.backup
+**/terraform.tfvars
+
+# Ignorar imagens
+*.png
+*.jpg
